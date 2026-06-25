@@ -1,0 +1,41 @@
+{
+    "v0.0.1": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.0.1/Windows.zip",
+            "name": "Windows.zip"
+        }
+    ],
+    "v0.0.2": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.0.2/Windows.zip",
+            "name": "Windows.zip"
+        },
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.0.2/RaincoatRunAway-arm64.apk",
+            "name": "RaincoatRunAway-arm64.apk"
+        }
+    ],
+    "v0.1.0": [],
+    "v0.1.1": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.1.1/Windows.zip",
+            "name": "Windows.zip"
+        },
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.1.1/RaincoatRunAway-arm64.apk",
+            "name": "RaincoatRunAway-arm64.apk"
+        }
+    ],
+    "Infinite Chair": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/InfiniteChair/Windows.zip",
+            "name": "Windows.zip"
+        }
+    ],
+    "v0.1.2": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.1.2/Windows.zip",
+            "name": "Windows.zip"
+        }
+    ]
+}

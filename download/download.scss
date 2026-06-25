@@ -1,0 +1,23 @@
+body {
+    position: relative;
+    top: 0px;
+    width: 100vw;
+    height: 100vh;
+    margin: 0%;
+}
+#container {
+    width: inherit;
+    height: inherit;
+}
+details {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
+.content_file{
+    border: 1px solid #747070;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
