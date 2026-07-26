@@ -37,5 +37,11 @@
             "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.1.2/Windows.zip",
             "name": "Windows.zip"
         }
+    ],
+    "v0.2.0": [
+        {
+            "link": "https://gh-proxy.com/https://github.com/MikuRunsAway/MikuRunsAway/releases/download/v0.2.0/RaincoatRunAway-arm64.apk",
+            "name": "MikuRunsAway-arm64.apk"
+        }
     ]
 }
